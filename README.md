@@ -2,6 +2,12 @@
 # pylocker
 An easy-to-use python application to encrypt/decrypt files.
 
+### Notice regarding Post Quantum Secure Encryption
+
+**I do not recommend using this project to store data** as it **does not implement Post Quantum Secure Encryption** which may be a future requirement for **reliably and securely encrypting data that is not possible to decrypt**, as of writing this.
+
+---
+
 # Project Update
 
 This repo is being replaced by [`sdcrypt`](https://www.github.com/tilas01/sdcrypt) I will keep this repo up but it will no longer be updated. If you wish to continue using this tool I recommend you switch to [`sdcrypt`](https://www.github.com/tilas01/sdcrypt).
