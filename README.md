@@ -2,6 +2,8 @@
 # pylocker
 An easy-to-use python application to encrypt/decrypt files.
 
+---
+
 ### Notice regarding Post Quantum Secure Encryption
 
 **I do not recommend using this project to store data** as it **does not implement Post Quantum Secure Encryption** which may be a future requirement for **reliably and securely encrypting data that is not possible to decrypt**, as of writing this.
