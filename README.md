@@ -6,7 +6,17 @@ An easy-to-use python application to encrypt/decrypt files.
 
 ### Notice regarding Post Quantum Secure Encryption
 
-**I do not recommend using this project to store data** as it **does not implement Post Quantum Secure Encryption** which may be a future requirement for **reliably and securely encrypting data that is not possible to decrypt**, as of writing this.
+**I do not recommend using this project to store data** as it **does not implement PQS (Post Quantum Secure) Encryption** which may be a future requirement for reliably securely encrypting data that is not possible to decrypt, as of writing this.
+
+If you use this project anyway your files **could be vulnerable** to a **harvest now, decrypt later attack**, meaning anything encrypted with this program could be decrypted by anyone who has the encrypted file data harvested **if** the encryption used by sdcrypt eventually becomes no longer impossible to decrypt without the correct key and salt by using Quantum Computing as well as recent advancements in AI and any other contributing factors leading to the encryption being defeated, I am not responsible for this, you have been warned.
+
+---
+
+### Notice regarding outdated encryption algorithms that are not PQS.
+
+This script saves your password hash and randomly generated salt locally, meaning an attacker with access to your machine can easily use a GPU to brute force the password offline with no rate-limiting.
+It also uses older algorithms that are easier to brute-force the password for encryption with the salt being on the disk also for the password hash.
+Due to the **weaker algorithms used by this script it takes far less compute and therefore overall time than it generally would to brute-force the password to decrypt your data than if it was using the latest and most secure algorithms made with all protocols made with PQS in mind.**
 
 ---
 
